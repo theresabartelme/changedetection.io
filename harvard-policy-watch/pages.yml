@@ -1,0 +1,59 @@
+# Pages to watch. Add, remove, or edit entries, then commit.
+#
+#   name:     label used in the email
+#   url:      page or PDF to fetch
+#   selector: (optional) CSS selector for just the part you care about,
+#             e.g. "main" or "#content". Leave it out to use the whole page.
+#   ignore:   (optional) list of regexes; matching lines are dropped before
+#             comparing (useful for "Last updated" stamps, view counters, etc.)
+
+pages:
+  # ---- Harvard College ----
+  - name: College Student Handbook (home page, links to current PDF)
+    url: https://handbook.college.harvard.edu/
+    selector: main
+
+  - name: College Student Handbook 2026-27 (PDF, v.1)
+    url: https://handbook.college.harvard.edu/sites/g/files/omnuum5551/files/2026-06/2026-2027%20Harvard%20College%20Student%20Handbook%20v.1.pdf
+
+  - name: DSO policies (health and safety, social events)
+    url: https://dso.college.harvard.edu/policies/health-and-safety
+    selector: main
+
+  - name: Harvard College Honor Code (OAISC)
+    url: https://oaisc.fas.harvard.edu/honor-code/
+    selector: main
+
+  # ---- University-wide speech, protest, and campus use ----
+  - name: University-wide Statement on Rights and Responsibilities
+    url: https://provost.harvard.edu/university-wide-statement-rights-and-responsibilities
+    selector: main
+
+  - name: Campus Use Rules
+    url: https://evp.harvard.edu/campus-use-rules
+    selector: main
+
+  - name: EVP University Policies and Rules index
+    url: https://evp.harvard.edu/university-policies
+    selector: main
+
+  # ---- Discrimination, bullying, Title IX ----
+  - name: CSNDR Non-Discrimination and Anti-Bullying policies page
+    url: https://csndr.harvard.edu/university-NDAB-policies
+    selector: main
+
+  - name: Non-Discrimination and Anti-Bullying Policies (PDF)
+    url: https://provost.harvard.edu/sites/g/files/omnuum12476/files/2025-07/non-discrimination_and_anti-bullying_policies.pdf
+
+  - name: CSNDR Title IX policies page
+    url: https://csndr.harvard.edu/university-title-ix-policies
+    selector: main
+
+  - name: FAS Non-Discrimination, Anti-Bullying and Professional Conduct Policies
+    url: https://www.fas.harvard.edu/reports/conduct-policy
+    selector: main
+
+  # ---- Research / export controls ----
+  - name: OVPR Export Controls Policies and Procedures (incl. Educational Program Screening)
+    url: https://research.harvard.edu/2021/04/19/export-controls-policies-and-procedures/
+    selector: article
