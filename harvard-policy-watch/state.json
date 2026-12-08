@@ -1,50 +1,50 @@
 {
   "campus-use-rules": {
-    "fails": 1,
+    "fails": 2,
     "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://evp.harvard.edu/campus-use-rules"
   },
   "college-student-handbook-2026-27-pdf-v-1": {
-    "fails": 1,
+    "fails": 2,
     "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://handbook.college.harvard.edu/sites/g/files/omnuum5551/files/2026-06/2026-2027%20Harvard%20College%20Student%20Handbook%20v.1.pdf"
   },
   "college-student-handbook-home-page-links-to-current-pdf": {
-    "fails": 1,
+    "fails": 2,
     "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://handbook.college.harvard.edu/"
   },
   "csndr-non-discrimination-and-anti-bullying-policies-page": {
-    "fails": 1,
+    "fails": 2,
     "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://csndr.harvard.edu/university-NDAB-policies"
   },
   "csndr-title-ix-policies-page": {
-    "fails": 1,
+    "fails": 2,
     "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://csndr.harvard.edu/university-title-ix-policies"
   },
   "dso-policies-health-and-safety-social-events": {
-    "fails": 1,
+    "fails": 2,
     "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://dso.college.harvard.edu/policies/health-and-safety"
   },
   "evp-university-policies-and-rules-index": {
-    "fails": 1,
+    "fails": 2,
     "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://evp.harvard.edu/university-policies"
   },
   "fas-non-discrimination-anti-bullying-and-professional-conduct-policies": {
-    "fails": 1,
+    "fails": 2,
     "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.fas.harvard.edu/reports/conduct-policy"
   },
   "harvard-college-honor-code-oaisc": {
-    "fails": 1,
+    "fails": 2,
     "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://oaisc.fas.harvard.edu/honor-code/"
   },
   "non-discrimination-and-anti-bullying-policies-pdf": {
-    "fails": 1,
+    "fails": 2,
     "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://provost.harvard.edu/sites/g/files/omnuum12476/files/2025-07/non-discrimination_and_anti-bullying_policies.pdf"
   },
   "ovpr-export-controls-policies-and-procedures-incl-educational-program-screening": {
     "fails": 0,
-    "last_ok": "2026-12-08 02:25 UTC"
+    "last_ok": "2026-12-08 19:33 UTC"
   },
   "university-wide-statement-on-rights-and-responsibilities": {
-    "fails": 1,
+    "fails": 2,
     "last_error": "HTTPError: 403 Client Error: Forbidden for url: https://provost.harvard.edu/university-wide-statement-rights-and-responsibilities"
   }
 }
