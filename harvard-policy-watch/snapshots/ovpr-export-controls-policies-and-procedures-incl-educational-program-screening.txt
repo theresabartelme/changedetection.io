@@ -1,0 +1,127 @@
+< Back to Research Policies & Compliance
+Research collaboration often involves the sharing of research materials, including biological samples, chemicals, reagents, research prototypes, and research equipment, including laptops to lasers. The transport and exchange of research materials may be subject to strict regulatory requirements related to the health and safety of shipping carriers and the public, international sanctions, protection of intellectual property, and export controls.
+Items, information, and technologies used for University research, including some readily available in the U.S., may be subject to U.S. export control regulations intended to prevent the proliferation of chemical or biological weapons, support national security policies, or protect U.S.- developed intellectual property. The entire research team will need to consider these regulations when transferring certain items, technology, or information to foreign nationals within the U.S. as well as outside the U.S.
+Policy Contacts
+Melissa Lopes, J.D.
+Senior Research Compliance Officer, OVPR
+Additionally, U.S. government sanctions restrict travel to, and financial transactions with, certain countries, individuals, and organizations, including certain foreign universities and research institutes. It is important to understand and comply with country-specific sanctions when travelling abroad and to comply with financial sanctions on individuals and organizations when entering into research collaborations with foreign individuals and entities.
+Harvard is committed to complying with applicable U.S. laws and regulations pertaining to exports of items, services and technology by or on behalf of the University. The University’s Chief Compliance Officer oversees Harvard’s compliance with U.S. export-control laws and regulations and chairs the Harvard University Export Control Council that reviews and advises the OVPR on export control issues.
+Below are some common areas where export control issues may arise:
+Educational Program Screening
+To support compliance with U.S. export controls and sanctions, Harvard has in place Restricted Party and Export Controls Screening for educational programs that may involve international participation or restricted content. These guidelines apply to a range of academic offerings including, but not limited to executive and professional education, online courses, conferences, and workshops, and are intended to help safeguard the University’s educational activities from regulatory risks.
+For more information, please refer to the Screening Requirements Bulletin <https://bpb-us-e1.wpmucdn.com/websites.harvard.edu/dist/f/106/files/2025/08/8.13.25_Harvard-Bulletin_Screening-for-Exec-Ed-Conferences-Workshops_FINAL.pdf>, which outlines when screening is necessary, as well as the following supporting materials:
+Frequently Asked Questions (FAQ) <https://research.harvard.edu/files/2025/11/Program-and-Events-FAQ-_11.10.2025.pdf>
+Infographic <https://research.harvard.edu/files/2025/10/Infographic_v3.pdf>
+All faculty, staff, and students planning or coordinating educational activities are encouraged to consult these resources and contact their School’s Export Control Administrator (ECA) with any questions.
+Shipping/Carrying Materials Overseas
+Any item that is sent from the United States to a foreign destination is an export. “Items” include biological materials, chemicals, research materials, software, technology, and information.
+The export of controlled items, information or software may require approval from the U.S. government in the form of an export license. An export license permits controlled tangible items or software to be sent outside the U.S. or controlled information or software to be shared with foreign persons in the U.S. or abroad.
+Before carrying, shipping, or otherwise sending materials outside of the United States, you should consult the International Shipping Guidance, the EH&S Research Materials Shipping and Transport Manual <https://www.ehs.harvard.edu/system/files/research_material_shipment_transport_manual.pdf>, and your School or Institute’s Export Control Administrator to determine whether an export license is required.
+Deemed Exports
+Technology, know how, and non-encryption source code that is released to foreign national within the U.S. is “deemed” to be an export to the country where the person is a resident or citizen and could be subject to export licensing requirements. This is what is commonly known as the “deemed export” rule. More information about Deemed Exports can be found in the FAQ at the Bureau of Industry and Security.
+Visa Deemed Export Certification: The U.S. Citizenship and Immigration Services (USCIS) requires the University to certify whether visa petitions for certain classes of foreign person work visas will require a license or other government authorization for the release of export-controlled technology or technical data during their employment. Under the export control laws, the transfer of such information is “deemed” an export to the country of origin of the individual with whom you are communicating.
+Harvard International Office Visa Intake Form: To meet the USCIS requirement, the University’s visa application includes a “Deemed Export Questionnaire and Certification.” This certification must be signed by the Principal Investigator or Department Chair and the School’s Compliance Officer, attesting to whether a deemed export license is required prior to the release of technology or technical data to the foreign person.
+Foreign Travel Issues
+Foreign travel raises a number of issues for researchers, as any trip outside the United States has the potential for the researcher to export both items and technical information that may be controlled. For these reasons, it is recommended that you review Harvard’s Global Support Services travel tools page, and keep in mind a few simple points while traveling abroad:
+Shipped v. Carried Items: Export-control laws do not distinguish between an item that is shipped and an item that is carried. Thus, if it is unlawful to ship an item to a certain country without a license, it is also unlawful to hand-carry with you, in your luggage. Although laptops are ordinarily licensed by the manufacturers for export to most countries, you may not be permitted to bring the same equipment to an embargoed country without first securing a license.
+Destination: Second, the destination determines what export controls or regulations apply. Check with your School or Institute’s Export Control Administrator before travelling to: Cuba, Iran, North Korea, the Crimea Region of the Ukraine, Syria, or China.
+Money: If you are traveling to a comprehensively sanctioned country, you may need a license to expend funds in that country. For example, under the Iranian embargo, you are permitted to spend money on hotels, food, or transportation without a license, but you may need a license from the Treasury Department in order to contract with local individuals and purchase certain research supplies.
+Sharing Data: Travel abroad always involves meeting new people; researchers are no exception. Export control issues can arise when a researcher interacts with people during scientific discussions or conferences in which controlled technical information may be exchanged. There is no export control issue if the researcher is presenting research results that have already been published. However, if the data have not been published, the researcher must ensure that there is no technical information included that may be controlled.
+Restricted Individuals/Business Entities: Travel abroad may also involve engaging in transactions with individuals or business entities which may be restricted by U.S. sanctions.
+Electronic Devices and Encryption Software: If you are traveling with your laptop or any other electronic devices these items along with the underlying technology, any data on your device, proprietary information, confidential records, and encryption software are all subject to export control regulations. Some foreign governments have regulations that permit the seizure of travelers’ computers and the review of their contents. U.S. Customs officials are also authorized to review the contents of travelers’ laptops without probable cause and can be held until your return.
+Sanctions, Restricted Parties, International Collaborations and Educational Services
+The Federal Government maintains comprehensive sanctions against countries such as Cuba, Iran, the Crimea, Donetsk and Luhansk Regions of Ukraine, and North Korea. The Federal Government also maintains lists of foreign government agencies, institutions (including universities), individuals and entities (including banks) that are considered “Restricted Parties.” U.S. entities such as Harvard cannot engage in financial transactions with, or provide services to, any Restricted Parties on such lists.
+Before travelling to comprehensively sanctioned countries, collaborating with a foreign entity or individual, or accepting invitations to present at an international conference, contact your School or Institute’s Export Control Administrator to screen the foreign individuals/entities involved and determine whether a license is required.
+Screens may also need to be conducted when:
+Enrolling foreign nationals in on-line education, executive education, or continuing educational programs.
+Inviting or selecting international participants, faculty, co-funders and co-hosts of workshops, conferences, or similar activities hosted, organized, or sponsored in whole or in part by Harvard.
+Otherwise providing services or sending or receiving funds from foreign entities and individuals.
+The Export Controls and Sanctions Guidance on RPS Screening <https://research.harvard.edu/files/2026/08/HU-RPS-Screening-Guidance-8-26-2026.pdf> provides further information on how to conduct SDN screens, and how to proceed if a screen results in a positive match.
+You should also reference the points to consider when travelling abroad in the Foreign Travel Issues section of this site.
+Cloud Computing
+Use of cloud computing may implicate export control related issues; to assist those planning to use outsourced IT Services an Export Control Guidance on Data Storage and Transmission <https://research.harvard.edu/files/2023/11/export_control_guidance_data_storage_and_transmission_10_25_18.pdf> has been prepared to provide you with more information.
+Military Critical Technical Data
+Process for Accessing Military Critical Technical Data: Harvard University’s Office of the Vice Provost for Research does not currently have an approved Military Critical Technical Agreement (Form DD2345) with the Joint Certification Program (“JCP”). The University Research Data Officer serves as the University’s Data Custodian for the purposes of any approval. All DD2345 related questions and requests must be directed to OVPR. Always work with the OVPR to:
+Confirm your need for JCP certification
+Obtain a JCP certification number for use on meeting/conference registration forms, etc.
+Establish a Technology Control Plan (TCP) for the receipt and management of any export controlled data or materials. An approved Technology Control Plan (TCP) is required for all JCP data, regardless of format, that will be accessed, developed, provided, used, or stored by or on behalf of the University or University personnel. A TCP is not required for meeting participation unless the participant will be retaining notes, conference proceedings, presentations, etc. from the meeting that require safeguarding.
+Note: University faculty, staff, trainees, and students engaging in University supported activities are required to use our institutional certification rather than register as an individual.
+About the Joint Certification Program for Access to Military Critical Technical Data: Access to unclassified technical data that discloses specifications for technology considered critical by the U.S. Department of Defense and/or Canadian Department of National Defense requires authorization. To facilitate authorization requests, the U.S. and Canada signed a Memorandum of Understanding (MOU) in 1985 that established the U.S. – Canada Joint Certification Program (JCP). For Harvard researchers, a JCP authorization is required when you plan to attend a meeting or a conference where unclassified technical data will be shared, used, or disclosed. Harvard has secured an institutional JCP authorization to facilitate the exchange of export controlled technical data in DoD funded research or the participation of University researchers in DoD sponsored events (e.g., to discuss program requirements or present research findings). Under the JCP, data is sent to the recipient’s Data Custodian named on the DD2345 who is then responsible for ensuring that appropriate safeguards (controls) are put in place to prevent unauthorized disclosures and exports before releasing it to the end user (i.e., researcher).
+Regulations & Definitions: Access to unclassified technical data may not be exported outside of the U.S. without an approval authorization or license under U.S. or Canadian export control laws. This also means that you cannot share any unclassified technical data to which you have access with any foreign nationals in the U.S.
+U.S. Defense Directive 5230.25 defines unclassified technical data as any of the following:
+Technical data with military or space application
+Blueprints, drawings, plans, instructions, computer software or documentation
+Other technical information that can be used (or be adapted for use) to design, engineer, produce, manufacture, operate, repair, overhaul, or reproduce any military or space equipment or technology concerning such equipment
+Here is more information on how to comply, related committees, and other helpful resources:
+How to Comply
+Confirm whether your research qualifies as fundamental research: Be alert to restrictions on the publication of your research results and on who can participate in your research. Provide your sponsored office with a complete description of the research you propose, including any non-disclosure agreements or other agreements that may restrict publication or access or that contemplate the possible acceptance or use of items or technology subject to U.S. export controls.
+Consult your school Export Control Administrator or Office of the Vice Provost before shipping or sharing technology, information or tangible research materials internationally. Research equipment, as well as the tangible results of research, such as prototypes, materials, and biological samples may require a license to ship or hand-carry outside the U.S. Consult your School’s Export Control Administrator prior to shipping or travelling with research items, samples or technology (including research equipment) internationally.
+When collaborating with foreign individuals and organizations, confirm that they are not individually subject to U.S. embargoes or sanctions. Contact your School’s Export Control Administrator to screen foreign nationals and organizations. Additionally, contact your School’s Export Control Administrator before travelling to, or conducting research in Cuba, Iran, North Korea, Syria, or the Crimea Region of the Ukraine.
+Why It’s Important
+University researchers may be individually subject to U.S. export control regulations and trade sanctions. The consequences for violating these regulations and sanctions are substantial, including civil fines and criminal penalties.
+Export Controls and Trade Sanctions are regulated by three federal agencies: the U.S. Commerce Department, The U.S. State Department and U.S. Department of the Treasury.
+U.S. Department of Commerce (Bureau of Industry and Security (“BIS”)) administer and enforce the Export Administration Regulations. The EAR primarily covers the export of “dual-use” commodities, software and technologies. Dual use items are those that have predominantly commercial uses, but that may also have the potential for military application. Items subject to the jurisdiction of the BIS are listed in the Commerce Control List (CCL) of the Export Administration Regulations (EAR).
+U.S. Department of State (Directorate of Defense Trade Controls (DDTC)) administers the International Traffic in Arms Regulations (ITAR), which regulates defense items, information and software and defense services in the form of technical assistance. Items regulated by the DDTC are identified on the U.S. Munitions List <https://www.pmddtc.state.gov/regulations_laws/documents/official_itar/ITAR_Part_121.pdf>of the ITAR.
+U.S. Department of the Treasury (Office of Foreign Assets Control (OFAC)) of the U.S. Department administers and enforces trade embargoes and economic sanctions. Trade sanctions may restrict a number of activities abroad. Additionally, OFAC maintains the list of embargoed countries and a summary of the embargoes. OFAC also maintains lists of Specially Designated Terrorists and Specially Designated nations and Blocked Persons (SDN) with whom U.S. persons are prohibited from engaging in any transactions due to U.S. foreign policy and national security concerns. Transfers of items and information to individuals or entities on these lists are prohibited without the prior approval of OFAC.
+The University is committed to complying with export control laws and regulations while also preserving and protecting an open research environment where foreign faculty, students, and scholars will not be singled out for restriction in accessing the University’s educational and research facilities. To determine whether export controls and trade sanctions impact your international collaboration, travel or shipment plans, consult with your School or Institute’s Export Control Administrator.
+Committee & School-specific Export Control Administrators
+Because awareness and oversight of Export Control are best accomplished at the local level, each School or Institute has an Export Control Administrator, designated to answer questions and oversee the implementation of compliance procedures within their respective schools, centers, laboratories and departments. Export Control Administrators:
+Advise on international shipments of research materials, see Research Material Shipment and Transport Manual <https://www.ehs.harvard.edu/system/files/research_material_shipment_transport_manual.pdf> and International Shipping guidance.
+Conduct preliminary reviews to determine whether an export license is required, pursuant to the University’s Export License Review and Approval <https://research.harvard.edu/files/2023/10/export_license_review_and_approval_10_31_19.pdf>policy.
+Co-Chairs
+Melissa Lopes, Senior Research Compliance Officer, OVPR
+Melissa Korf, Sr Director, Research Contracts, Data & Security
+Faculty of Arts and Sciences (ORAC)
+ORAC_exportcontrol@harvard.edu
+School of Engineering and Applied Sciences (ORAC)
+ORAC_exportcontrol@harvard.edu
+Harvard Business School
+Alain Bonacossa, Managing Director, Division of Research and Faculty Development
+Harvard Divinity School
+Jamie Johnson-Riley, Registrar
+Karin Grundler-Whitacre, Assistant Dean for Faculty and Academic Affairs
+Harvard Global Support Services
+Kaelen Kennedy, Senior International Program Consultant
+Harvard International Office
+Jennifer Havlicek, Assistant Director
+Harvard Kennedy School
+Liz Brady, Senior Sponsored Programs Administrator
+Harvard Law School
+Jason Calieri, Asst. Director of Sponsored Research
+Harvard Medical School/Harvard School of Dental Medicine
+Lindsay Monahan, Associate Director, Research Security
+Harvard School of Public Health (ORAC)
+ORAC_exportcontrol@harvard.edu
+Harvard Graduate School of Design
+Christina Burkot, Senior Research Programs Administrator
+Harvard Graduate School of Education
+Tiffany Blackman, Senior Director of Research Administration
+Office of the General Counsel
+Kristen Perriello, University Attorney
+Office of Sponsored Programs
+Rob Kirsh, Director, Pre-Award Services
+Office of Technology Development
+Maryanne Fenerjian, Director of Technology Transfer Policy
+Wyss Institute
+Katrin Duevel, Compliance Officer
+Ex Oficio
+Ara Tahmassian –University Chief Research Compliance Office
+Helpful Resources
+Export Control Council Members
+Export Control Policy Statement <https://research.harvard.edu/files/2026/08/HU-Export-Controls-and-Sanctions-Policy-Statement-REV-8-25-2026.pdf>
+Export License Review and Approval <https://research.harvard.edu/files/2023/10/export_license_review_and_approval_10_31_19.pdf>
+Harvard’s Openness in Research policy
+Export Controls and Sanctions Guidance on RPS Screening <https://research.harvard.edu/files/2026/08/HU-RPS-Screening-Guidance-8-26-2026.pdf>
+International Travel Guidance <https://research.harvard.edu/files/2023/10/updated_international_travel_pamphlet_3_17_17.pdf>
+Information Security Office Advisory for Travelers <http://security.harvard.edu/files/it-security-new/files/advisory_for_travelers_.pdf>
+International Data Security Guidance
+International Shipping Guidance <https://research.harvard.edu/files/2023/11/International_Shipping_ExportControl_Other.pdf>
+Restricted Biological Agents and Export Control Guide <https://research.harvard.edu/files/2023/11/Restricted-Biological-Agents-and-Export-Control-Guide.pdf>
+Introduction to Export Controls Laws and Regulations
+EH&S Research Material Shipment and Transport Manual <https://www.ehs.harvard.edu/system/files/research_material_shipment_transport_manual.pdf>
+Cuban Sanctions Advisory <https://research.harvard.edu/files/2023/11/cuban_sanctions_advisory_4_14_16._docx.pdf>
+Guidance on Travel to Iran <https://research.harvard.edu/files/2023/11/guidance_on_travel_to_iran.pdf>
+Communications from OVPR
+10/16/25 – John H. Shaw: Follow-Up on Expanding Compliance Functions: New Resources (PDF) <https://research.harvard.edu/files/2025/10/10-14-2025-INTERNAL-COMMUNICATION_-Follow-Up-on-Expanding-Compliance-Functions_-New-Resources.pdf>
+8/14/25 – John H. Shaw: Reminder: Restricted Party and Export Controls Screening Process (PDF) <https://research.harvard.edu/files/2025/08/8-14-2025-INTERNAL-COMMUNICATION_-Reminder_-Restricted-Party-and-Export-Controls-Screening-Process.pdf>
+Training: Export Control Policies & Procedures Training
